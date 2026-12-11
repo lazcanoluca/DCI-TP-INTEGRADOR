@@ -10610,7 +10610,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "BOOT0"
 			(at 25.4 160.0199 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10851,7 +10851,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "NRST"
 			(at 64.77 154.9399 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11946,7 +11946,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "C13"
 			(at 27.94 122.2374 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14434,7 +14434,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "PWR"
 			(at 41.91 122.2374 90)
 			(show_name no)
 			(do_not_autoplace no)
